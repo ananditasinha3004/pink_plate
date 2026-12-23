@@ -2,6 +2,8 @@
 
 A local-first meal and accounts tracker for a hostel or shared mess. The manager records daily meals, reviews WhatsApp poll screenshots, tracks expenses and payments, and prepares a monthly statement for residents.
 
+![Pink Plate dashboard showing meal counts, residents, payments, expenses and recent meals](docs/dashboard.png)
+
 ## Features
 
 - **Dashboard:** current-month meal units, today's meal counts, residents, collections, expenses, and the calculated meal rate.

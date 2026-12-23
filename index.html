@@ -46,7 +46,7 @@
   </dialog>
   <dialog id="batchDialog" class="dialog batch-dialog" aria-labelledby="batchDialogTitle">
     <div class="batch-modal">
-      <header class="batch-modal-head"><div><p class="eyebrow">WHATSAPP POLL REVIEW</p><h2 id="batchDialogTitle">Review extracted voters</h2></div><div class="batch-head-actions"><button type="button" class="btn btn-secondary btn-small" id="processPolls" disabled>Read all screenshots</button><button type="button" class="btn btn-secondary btn-small" id="clearPolls" disabled>Clear batch</button><button type="button" class="voter-icon batch-close" data-close-batch aria-label="Close poll review">✕</button></div></header>
+      <header class="batch-modal-head"><div><p class="eyebrow">WHATSAPP POLL REVIEW</p><h2 id="batchDialogTitle">Review extracted voters</h2></div><div class="batch-head-actions"><label class="btn btn-secondary btn-small" for="morePollFiles">＋ Add more photos</label><input id="morePollFiles" type="file" accept="image/*" multiple hidden><button type="button" class="btn btn-secondary btn-small" id="processPolls" disabled>Read all screenshots</button><button type="button" class="btn btn-secondary btn-small" id="clearPolls" disabled>Clear batch</button><button type="button" class="voter-icon batch-close" data-close-batch aria-label="Close poll review">✕</button></div></header>
       <div id="batchReview" class="batch-dialog-scroll"></div>
       <footer class="batch-modal-foot"><span id="batchModalStatus" class="detail-line"></span><button class="btn btn-primary" id="applyBatch">Apply reviewed polls</button></footer>
     </div>
@@ -54,7 +54,7 @@
   <dialog id="cropDialog" class="dialog crop-dialog" aria-labelledby="cropDialogTitle">
     <div class="crop-dialog-content">
       <h2 id="cropDialogTitle">Adjust OCR crop</h2>
-      <p>Drag over the voter name in the uploaded screenshot. Keep the avatar and vote time outside the selection.</p>
+      <p>Drag over the voter name in the uploaded screenshot. Include the full height of letters such as y, g and p. Keep the avatar and vote time outside the selection, then click Re-read selected name.</p>
       <div id="cropStage" class="crop-stage"><img id="cropImage" alt="Uploaded poll for manual cropping"><div id="cropSelection" class="crop-selection" hidden></div></div>
       <div id="cropError" class="form-error" role="alert"></div>
       <div class="dialog-actions"><button type="button" class="btn btn-secondary" id="cancelCrop">Cancel</button><button type="button" class="btn btn-primary" id="readCrop" disabled>Re-read selected name</button></div>
@@ -69,10 +69,11 @@
       <div id="voterSuggestions" class="suggestion-buttons"></div>
       <div class="field"><label for="voterResident">MATCH RESIDENT</label><select id="voterResident"><option value="">Choose a resident</option></select></div>
       <div class="field"><label for="voterStatus">REVIEW STATUS</label><select id="voterStatus"><option value="pending">Needs review</option><option value="matched">Matched resident — confirm</option><option value="unknown">UNKNOWN voter</option><option value="ignored">Not a voter — retain text</option></select></div>
+      <label class="dialog-copy"><input type="checkbox" id="rememberVoterName" checked> Remember this poll name for the confirmed resident in future uploads.</label>
       <div id="voterFormError" class="form-error" role="alert"></div>
       <div class="dialog-actions voter-dialog-actions"><button type="button" class="btn btn-secondary" id="addVoterAsResident">＋ Add as resident</button><button type="button" class="btn btn-secondary" id="cancelVoter">Cancel</button><button type="submit" class="btn btn-primary">Save review</button></div>
     </form>
   </dialog>
-  <script src="app.js?v=13"></script>
+  <script src="app.js?v=20"></script>
 </body>
 </html>
